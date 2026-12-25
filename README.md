@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Ivy Ko 👋
 
-<!--
-**ivykogit/ivykogit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data & AI Engineer | Cloud | Automation | Data Engineering | AI
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Data & AI Engineer with interests in
+cloud technologies, data engineering, automation,
+and AI-powered solutions.
+
+I enjoy building practical applications, exploring
+new technologies, and continuously developing my
+technical skills.
+
+## 🛠️ Technical Interests
+- Data Engineering & SQL
+- Python & Automation
+- AWS Cloud Technologies
+- GitHub & Version Control
+- Apache Airflow
+- AI & Application Development
+
+## 🎓 Professional Certifications
+
+- 🤖 **AWS Certified AI Practitioner** | AWS | Sep 2026
+- ☁️ **AWS Certified Cloud Practitioner** | AWS | Dec 2025
+- 📊 **Project Management Professional (PMP)** | PMI | Aug 2025
+- ✈️ **Altéa DC-FM Certification** | Amadeus | Oct 2025
+
+### 🏅 Additional Learning & Recognition
+- GitHub Actions (GH-200) Cert Ready Badge
+
+## 🚀 Featured Projects
+- **Maths Battle**: A multiplayer maths-learning
+  application built with TypeScript.
+
+## 📚 Currently Learning
+- Apache Airflow
+- Snowflake
+- AI Engineering
