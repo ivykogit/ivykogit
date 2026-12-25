@@ -31,8 +31,19 @@ technical skills.
 - GitHub Actions (GH-200) Cert Ready Badge
 
 ## 🚀 Featured Projects
-- **Maths Battle**: A multiplayer maths-learning
-  application built with TypeScript.
+### 🧮 Maths Battle
+
+An interactive mathematics-learning Progressive Web App
+built with TypeScript for children and families.
+
+Features individual practice, performance tracking,
+and offline learning.
+
+Real-time multiplayer across separate devices is planned.
+
+🎮 https://ivykogit.github.io/maths-battle/
+
+💻 https://github.com/ivykogit/maths-battle
 
 ## 📚 Currently Learning
 - Apache Airflow
